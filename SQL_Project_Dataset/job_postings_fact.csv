@@ -1,0 +1,6 @@
+job_id,job_title_short,company_id,salary_year_avg,job_posted_date
+101,Data Analyst,1,90000,2025-01-10
+102,Data Scientist,2,120000,2025-02-12
+103,BI Analyst,5,70000,2025-03-08
+104,Data Engineer,3,110000,2025-04-15
+105,Data Analyst,4,95000,2025-05-20

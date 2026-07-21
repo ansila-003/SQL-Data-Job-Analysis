@@ -1,0 +1,1 @@
+\copy company_dim FROM 'C:\Users\anuan\Desktop\SQL PROJECT\SQL_Project_Dataset\company_dim.csv' DELIMITER ',' CSV HEADER;
